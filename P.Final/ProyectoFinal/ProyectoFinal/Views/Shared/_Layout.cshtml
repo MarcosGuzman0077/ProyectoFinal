@@ -1,0 +1,110 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>@ViewBag.Title - Citas Spa</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    @Styles.Render("~/Content/css")
+    @Scripts.Render("~/bundles/modernizr")
+    <style>
+        body {
+            display: flex;
+            min-height: 100vh;
+            margin: 0;
+        }
+
+        .sidebar {
+            width: 240px;
+            background-color: #343a40;
+            color: white;
+            flex-shrink: 0;
+            display: flex;
+            flex-direction: column;
+        }
+
+            .sidebar a {
+                color: white;
+                padding: 15px 20px;
+                display: block;
+                text-decoration: none;
+            }
+
+                .sidebar a:hover {
+                    background-color: #495057;
+                }
+
+        .main-content {
+            flex-grow: 1;
+            padding: 20px;
+        }
+
+        .navbar-brand img {
+            height: 40px;
+            width: auto;
+            margin-right: 10px;
+        }
+
+        .sidebar-header {
+            display: flex;
+            align-items: center;
+            padding: 15px 20px;
+            border-bottom: 1px solid #495057;
+        }
+
+        .sidebar-footer {
+            margin-top: auto;
+            padding: 15px 20px;
+            border-top: 1px solid #495057;
+        }
+
+        .btn-logout {
+            background-color: transparent;
+            border: 1px solid #fff;
+            color: white;
+            padding: 5px 10px;
+        }
+
+            .btn-logout:hover {
+                background-color: white;
+                color: blue;
+            }
+    </style>
+</head>
+<body>
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <div class="sidebar-header">
+            <img src="@Url.Content("~/Content/img/ImgenSpa.png")" alt="Logo Spa" style="height: 40px;" />
+            <span style="margin-left: 10px;">Citas Spa</span>
+        </div>
+
+        <a href="@Url.Action("Index", "Home")">Inicio</a>
+        <a href="@Url.Action("Index", "Pacientes")">Pacientes</a>
+        <a href="@Url.Action("Index", "Servicios")">Servicios</a>
+        <a href="@Url.Action("Index", "Terapeutas")">Terapeutas</a>
+        <a href="@Url.Action("Index", "Citas")">Citas</a>
+
+        <div class="sidebar-footer">
+            <div style="margin-bottom: 10px;">
+                
+            </div>
+            <form action="@Url.Action("Logout", "Cuenta")" method="post">
+                <button type="submit" class="btn-logout">Cerrar sesión</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Contenido principal -->
+    <div class="main-content">
+        @RenderBody()
+        <hr />
+        <footer>
+            <p>&copy; @DateTime.Now.Year - Mi aplicación ASP.NET</p>
+        </footer>
+    </div>
+
+    @Scripts.Render("~/bundles/jquery")
+    @Scripts.Render("~/bundles/bootstrap")
+    @RenderSection("scripts", required: false)
+</body>
+</html>

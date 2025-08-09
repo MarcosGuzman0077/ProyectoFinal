@@ -1,0 +1,113 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>@ViewBag.Title - Citas Spa Marcos</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    @Styles.Render("~/Content/css")
+    @Scripts.Render("~/bundles/modernizr")
+    <style>
+        body {
+            display: flex;
+            min-height: 100vh;
+            margin: 0;
+            font-family: Arial;
+            position: relative;
+            background-image: url('@Url.Content("~/Content/img/SpaM.jpeg")');
+            background-size: contain;
+            background-repeat: no-repeat;
+            background-position: center center;
+        }
+
+    /* Capa semitransparente para oscurecer la imagen */
+    .overlay {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 50%;
+        height: 50%;
+        background-color: rgba(0, 0, 0, 0.4); /* más opaco si usas 0.5 o 0.6 */
+        z-index: -1;
+    }
+
+    .sidebar {
+        width: 200px;
+        background-color: rgba(52, 58, 64, 0.9); /* semitransparente */
+        color: white;
+        padding: 20px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+
+    .content {
+        flex: 1;
+        padding: 20px;
+        color: white; /* mejor contraste */
+    }
+
+    .sidebar-header img {
+        height: 80px;
+    }
+
+    .btn-logout {
+        background-color: transparent;
+        border: 1px solid #fff;
+        color: #fff;
+        padding: 5px 10px;
+        cursor: pointer;
+    }
+
+    .btn-logout:hover {
+        background-color: white;
+        color: black;
+    }
+
+    .sidebar a {
+        color: white;
+        text-decoration: none;
+        margin: 10px 0;
+        display: block;
+    }
+
+    .sidebar a:hover {
+        background-color: #495057;
+        padding-left: 5px;
+    }
+    </style>
+
+</head>
+<body>
+    <div class="sidebar">
+        <div>
+            <div class="sidebar-header">
+                <img src="@Url.Content("~/Content/img/ImgenSpa.png")" alt="Logo Spa" />
+                <h5>Citas Spa Marcos</h5>
+            </div>
+            <a href="@Url.Action("Index", "Home")">Inicio</a>
+            <a href="@Url.Action("Index", "Pacientes")">Pacientes</a>
+            <a href="@Url.Action("Index", "Servicios")">Servicios</a>
+            <a href="@Url.Action("Index", "Terapeutas")">Terapeutas</a>
+            <a href="@Url.Action("Index", "Citas")">Citas</a>
+        </div>
+        <div>
+            <form action="@Url.Action("Logout", "Cuenta")" method="post">
+                <button type="submit" class="btn-logout">Cerrar sesión</button>
+            </form>
+        </div>
+    </div>
+
+    <div class="content">
+        @RenderBody()
+        <hr />
+        <footer>
+            <p>&copy; @DateTime.Now.Year - Citas Spa ASP.NET</p>
+        </footer>
+    </div>
+
+    @Scripts.Render("~/bundles/jquery")
+    @Scripts.Render("~/bundles/bootstrap")
+    @RenderSection("scripts", required: false)
+</body>
+</html>
+

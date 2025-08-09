@@ -1,0 +1,651 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{630466D6-03F6-4009-833B-6D5DD6D52C72}|ProyectoFinal\\ProyectoFinal.csproj|C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\proyectofinal\\views\\terapeutas\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{630466D6-03F6-4009-833B-6D5DD6D52C72}|ProyectoFinal\\ProyectoFinal.csproj|solutionrelative:proyectofinal\\views\\terapeutas\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{630466D6-03F6-4009-833B-6D5DD6D52C72}|ProyectoFinal\\ProyectoFinal.csproj|C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\proyectofinal\\views\\servicios\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{630466D6-03F6-4009-833B-6D5DD6D52C72}|ProyectoFinal\\ProyectoFinal.csproj|solutionrelative:proyectofinal\\views\\servicios\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{630466D6-03F6-4009-833B-6D5DD6D52C72}|ProyectoFinal\\ProyectoFinal.csproj|C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\proyectofinal\\views\\pacientes\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{630466D6-03F6-4009-833B-6D5DD6D52C72}|ProyectoFinal\\ProyectoFinal.csproj|solutionrelative:proyectofinal\\views\\pacientes\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{630466D6-03F6-4009-833B-6D5DD6D52C72}|ProyectoFinal\\ProyectoFinal.csproj|C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\proyectofinal\\views\\citas\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{630466D6-03F6-4009-833B-6D5DD6D52C72}|ProyectoFinal\\ProyectoFinal.csproj|solutionrelative:proyectofinal\\views\\citas\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{630466D6-03F6-4009-833B-6D5DD6D52C72}|ProyectoFinal\\ProyectoFinal.csproj|C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\proyectofinal\\views\\citas\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{630466D6-03F6-4009-833B-6D5DD6D52C72}|ProyectoFinal\\ProyectoFinal.csproj|solutionrelative:proyectofinal\\views\\citas\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{630466D6-03F6-4009-833B-6D5DD6D52C72}|ProyectoFinal\\ProyectoFinal.csproj|C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\proyectofinal\\views\\citas\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{630466D6-03F6-4009-833B-6D5DD6D52C72}|ProyectoFinal\\ProyectoFinal.csproj|solutionrelative:proyectofinal\\views\\citas\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{630466D6-03F6-4009-833B-6D5DD6D52C72}|ProyectoFinal\\ProyectoFinal.csproj|C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\proyectofinal\\models\\terapeuta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{630466D6-03F6-4009-833B-6D5DD6D52C72}|ProyectoFinal\\ProyectoFinal.csproj|solutionrelative:proyectofinal\\models\\terapeuta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{630466D6-03F6-4009-833B-6D5DD6D52C72}|ProyectoFinal\\ProyectoFinal.csproj|C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\proyectofinal\\models\\spadbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{630466D6-03F6-4009-833B-6D5DD6D52C72}|ProyectoFinal\\ProyectoFinal.csproj|solutionrelative:proyectofinal\\models\\spadbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{630466D6-03F6-4009-833B-6D5DD6D52C72}|ProyectoFinal\\ProyectoFinal.csproj|C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\proyectofinal\\models\\servicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{630466D6-03F6-4009-833B-6D5DD6D52C72}|ProyectoFinal\\ProyectoFinal.csproj|solutionrelative:proyectofinal\\models\\servicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{630466D6-03F6-4009-833B-6D5DD6D52C72}|ProyectoFinal\\ProyectoFinal.csproj|C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\proyectofinal\\models\\paciente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{630466D6-03F6-4009-833B-6D5DD6D52C72}|ProyectoFinal\\ProyectoFinal.csproj|solutionrelative:proyectofinal\\models\\paciente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{630466D6-03F6-4009-833B-6D5DD6D52C72}|ProyectoFinal\\ProyectoFinal.csproj|C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\proyectofinal\\models\\cita.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{630466D6-03F6-4009-833B-6D5DD6D52C72}|ProyectoFinal\\ProyectoFinal.csproj|solutionrelative:proyectofinal\\models\\cita.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{630466D6-03F6-4009-833B-6D5DD6D52C72}|ProyectoFinal\\ProyectoFinal.csproj|C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\proyectofinal\\controllers\\terapeutascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{630466D6-03F6-4009-833B-6D5DD6D52C72}|ProyectoFinal\\ProyectoFinal.csproj|solutionrelative:proyectofinal\\controllers\\terapeutascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{630466D6-03F6-4009-833B-6D5DD6D52C72}|ProyectoFinal\\ProyectoFinal.csproj|C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\proyectofinal\\controllers\\servicioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{630466D6-03F6-4009-833B-6D5DD6D52C72}|ProyectoFinal\\ProyectoFinal.csproj|solutionrelative:proyectofinal\\controllers\\servicioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{630466D6-03F6-4009-833B-6D5DD6D52C72}|ProyectoFinal\\ProyectoFinal.csproj|c:\\users\\yisel ramirez\\desktop\\trabajosdelaufhec\\marcos\\proyectofinal\\proyectofinal\\controllers\\pacientescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{630466D6-03F6-4009-833B-6D5DD6D52C72}|ProyectoFinal\\ProyectoFinal.csproj|solutionrelative:proyectofinal\\controllers\\pacientescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{630466D6-03F6-4009-833B-6D5DD6D52C72}|ProyectoFinal\\ProyectoFinal.csproj|C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\proyectofinal\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{630466D6-03F6-4009-833B-6D5DD6D52C72}|ProyectoFinal\\ProyectoFinal.csproj|solutionrelative:proyectofinal\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{630466D6-03F6-4009-833B-6D5DD6D52C72}|ProyectoFinal\\ProyectoFinal.csproj|C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\proyectofinal\\controllers\\citascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{630466D6-03F6-4009-833B-6D5DD6D52C72}|ProyectoFinal\\ProyectoFinal.csproj|solutionrelative:proyectofinal\\controllers\\citascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{630466D6-03F6-4009-833B-6D5DD6D52C72}|ProyectoFinal\\ProyectoFinal.csproj|c:\\users\\yisel ramirez\\desktop\\trabajosdelaufhec\\marcos\\proyectofinal\\proyectofinal\\views\\terapeutas\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{630466D6-03F6-4009-833B-6D5DD6D52C72}|ProyectoFinal\\ProyectoFinal.csproj|solutionrelative:proyectofinal\\views\\terapeutas\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{630466D6-03F6-4009-833B-6D5DD6D52C72}|ProyectoFinal\\ProyectoFinal.csproj|c:\\users\\yisel ramirez\\desktop\\trabajosdelaufhec\\marcos\\proyectofinal\\proyectofinal\\views\\servicios\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{630466D6-03F6-4009-833B-6D5DD6D52C72}|ProyectoFinal\\ProyectoFinal.csproj|solutionrelative:proyectofinal\\views\\servicios\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{630466D6-03F6-4009-833B-6D5DD6D52C72}|ProyectoFinal\\ProyectoFinal.csproj|c:\\users\\yisel ramirez\\desktop\\trabajosdelaufhec\\marcos\\proyectofinal\\proyectofinal\\views\\pacientes\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{630466D6-03F6-4009-833B-6D5DD6D52C72}|ProyectoFinal\\ProyectoFinal.csproj|solutionrelative:proyectofinal\\views\\pacientes\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{630466D6-03F6-4009-833B-6D5DD6D52C72}|ProyectoFinal\\ProyectoFinal.csproj|C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\proyectofinal\\views\\citas\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{630466D6-03F6-4009-833B-6D5DD6D52C72}|ProyectoFinal\\ProyectoFinal.csproj|solutionrelative:proyectofinal\\views\\citas\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{630466D6-03F6-4009-833B-6D5DD6D52C72}|ProyectoFinal\\ProyectoFinal.csproj|C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\proyectofinal\\views\\citas\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{630466D6-03F6-4009-833B-6D5DD6D52C72}|ProyectoFinal\\ProyectoFinal.csproj|solutionrelative:proyectofinal\\views\\citas\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{630466D6-03F6-4009-833B-6D5DD6D52C72}|ProyectoFinal\\ProyectoFinal.csproj|c:\\users\\yisel ramirez\\desktop\\trabajosdelaufhec\\marcos\\proyectofinal\\proyectofinal\\views\\servicios\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{630466D6-03F6-4009-833B-6D5DD6D52C72}|ProyectoFinal\\ProyectoFinal.csproj|solutionrelative:proyectofinal\\views\\servicios\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{630466D6-03F6-4009-833B-6D5DD6D52C72}|ProyectoFinal\\ProyectoFinal.csproj|C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\proyectofinal\\views\\pacientes\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{630466D6-03F6-4009-833B-6D5DD6D52C72}|ProyectoFinal\\ProyectoFinal.csproj|solutionrelative:proyectofinal\\views\\pacientes\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{630466D6-03F6-4009-833B-6D5DD6D52C72}|ProyectoFinal\\ProyectoFinal.csproj|C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\proyectofinal\\views\\terapeutas\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{630466D6-03F6-4009-833B-6D5DD6D52C72}|ProyectoFinal\\ProyectoFinal.csproj|solutionrelative:proyectofinal\\views\\terapeutas\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{630466D6-03F6-4009-833B-6D5DD6D52C72}|ProyectoFinal\\ProyectoFinal.csproj|C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\proyectofinal\\views\\terapeutas\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{630466D6-03F6-4009-833B-6D5DD6D52C72}|ProyectoFinal\\ProyectoFinal.csproj|solutionrelative:proyectofinal\\views\\terapeutas\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{630466D6-03F6-4009-833B-6D5DD6D52C72}|ProyectoFinal\\ProyectoFinal.csproj|C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\proyectofinal\\views\\terapeutas\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{630466D6-03F6-4009-833B-6D5DD6D52C72}|ProyectoFinal\\ProyectoFinal.csproj|solutionrelative:proyectofinal\\views\\terapeutas\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{630466D6-03F6-4009-833B-6D5DD6D52C72}|ProyectoFinal\\ProyectoFinal.csproj|C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\proyectofinal\\views\\servicios\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{630466D6-03F6-4009-833B-6D5DD6D52C72}|ProyectoFinal\\ProyectoFinal.csproj|solutionrelative:proyectofinal\\views\\servicios\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{630466D6-03F6-4009-833B-6D5DD6D52C72}|ProyectoFinal\\ProyectoFinal.csproj|C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\proyectofinal\\views\\pacientes\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{630466D6-03F6-4009-833B-6D5DD6D52C72}|ProyectoFinal\\ProyectoFinal.csproj|solutionrelative:proyectofinal\\views\\pacientes\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{630466D6-03F6-4009-833B-6D5DD6D52C72}|ProyectoFinal\\ProyectoFinal.csproj|C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\proyectofinal\\views\\pacientes\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{630466D6-03F6-4009-833B-6D5DD6D52C72}|ProyectoFinal\\ProyectoFinal.csproj|solutionrelative:proyectofinal\\views\\pacientes\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{630466D6-03F6-4009-833B-6D5DD6D52C72}|ProyectoFinal\\ProyectoFinal.csproj|C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\proyectofinal\\views\\servicios\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{630466D6-03F6-4009-833B-6D5DD6D52C72}|ProyectoFinal\\ProyectoFinal.csproj|solutionrelative:proyectofinal\\views\\servicios\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{630466D6-03F6-4009-833B-6D5DD6D52C72}|ProyectoFinal\\ProyectoFinal.csproj|C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\proyectofinal\\migrations\\202508082052048_agregarduracionminutos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{630466D6-03F6-4009-833B-6D5DD6D52C72}|ProyectoFinal\\ProyectoFinal.csproj|solutionrelative:proyectofinal\\migrations\\202508082052048_agregarduracionminutos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{630466D6-03F6-4009-833B-6D5DD6D52C72}|ProyectoFinal\\ProyectoFinal.csproj|C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\proyectofinal\\migrations\\configuration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{630466D6-03F6-4009-833B-6D5DD6D52C72}|ProyectoFinal\\ProyectoFinal.csproj|solutionrelative:proyectofinal\\migrations\\configuration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{630466D6-03F6-4009-833B-6D5DD6D52C72}|ProyectoFinal\\ProyectoFinal.csproj|C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\proyectofinal\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{630466D6-03F6-4009-833B-6D5DD6D52C72}|ProyectoFinal\\ProyectoFinal.csproj|solutionrelative:proyectofinal\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{630466D6-03F6-4009-833B-6D5DD6D52C72}|ProyectoFinal\\ProyectoFinal.csproj|C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\proyectofinal\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{630466D6-03F6-4009-833B-6D5DD6D52C72}|ProyectoFinal\\ProyectoFinal.csproj|solutionrelative:proyectofinal\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{630466D6-03F6-4009-833B-6D5DD6D52C72}|ProyectoFinal\\ProyectoFinal.csproj|C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\proyectofinal\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{630466D6-03F6-4009-833B-6D5DD6D52C72}|ProyectoFinal\\ProyectoFinal.csproj|solutionrelative:proyectofinal\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{630466D6-03F6-4009-833B-6D5DD6D52C72}|ProyectoFinal\\ProyectoFinal.csproj|C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\proyectofinal\\migrations\\202507311521239_actualizarmodelocita.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{630466D6-03F6-4009-833B-6D5DD6D52C72}|ProyectoFinal\\ProyectoFinal.csproj|solutionrelative:proyectofinal\\migrations\\202507311521239_actualizarmodelocita.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{630466D6-03F6-4009-833B-6D5DD6D52C72}|ProyectoFinal\\ProyectoFinal.csproj|C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\proyectofinal\\views\\shared\\_layoutinicio.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{630466D6-03F6-4009-833B-6D5DD6D52C72}|ProyectoFinal\\ProyectoFinal.csproj|solutionrelative:proyectofinal\\views\\shared\\_layoutinicio.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SpaDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\ProyectoFinal\\Models\\SpaDbContext.cs",
+              "RelativeDocumentMoniker": "ProyectoFinal\\Models\\SpaDbContext.cs",
+              "ToolTip": "C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\ProyectoFinal\\Models\\SpaDbContext.cs",
+              "RelativeToolTip": "ProyectoFinal\\Models\\SpaDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T13:03:14.223Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Terapeuta.cs",
+              "DocumentMoniker": "C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\ProyectoFinal\\Models\\Terapeuta.cs",
+              "RelativeDocumentMoniker": "ProyectoFinal\\Models\\Terapeuta.cs",
+              "ToolTip": "C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\ProyectoFinal\\Models\\Terapeuta.cs",
+              "RelativeToolTip": "ProyectoFinal\\Models\\Terapeuta.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T19:58:24.069Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\ProyectoFinal\\Views\\Citas\\Create.cshtml",
+              "RelativeDocumentMoniker": "ProyectoFinal\\Views\\Citas\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\ProyectoFinal\\Views\\Citas\\Create.cshtml",
+              "RelativeToolTip": "ProyectoFinal\\Views\\Citas\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-31T15:45:00.145Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\ProyectoFinal\\Views\\Citas\\Delete.cshtml",
+              "RelativeDocumentMoniker": "ProyectoFinal\\Views\\Citas\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\ProyectoFinal\\Views\\Citas\\Delete.cshtml",
+              "RelativeToolTip": "ProyectoFinal\\Views\\Citas\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-08T21:46:11.507Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\ProyectoFinal\\Views\\Citas\\Details.cshtml",
+              "RelativeDocumentMoniker": "ProyectoFinal\\Views\\Citas\\Details.cshtml",
+              "ToolTip": "C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\ProyectoFinal\\Views\\Citas\\Details.cshtml",
+              "RelativeToolTip": "ProyectoFinal\\Views\\Citas\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-08T21:45:44.42Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\ProyectoFinal\\Views\\Pacientes\\Create.cshtml",
+              "RelativeDocumentMoniker": "ProyectoFinal\\Views\\Pacientes\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\ProyectoFinal\\Views\\Pacientes\\Create.cshtml",
+              "RelativeToolTip": "ProyectoFinal\\Views\\Pacientes\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-08T21:57:29.341Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\ProyectoFinal\\Views\\Servicios\\Create.cshtml",
+              "RelativeDocumentMoniker": "ProyectoFinal\\Views\\Servicios\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\ProyectoFinal\\Views\\Servicios\\Create.cshtml",
+              "RelativeToolTip": "ProyectoFinal\\Views\\Servicios\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-08T21:55:32.962Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\ProyectoFinal\\Views\\Terapeutas\\Create.cshtml",
+              "RelativeDocumentMoniker": "ProyectoFinal\\Views\\Terapeutas\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\ProyectoFinal\\Views\\Terapeutas\\Create.cshtml",
+              "RelativeToolTip": "ProyectoFinal\\Views\\Terapeutas\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-08T22:00:03.888Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Servicio.cs",
+              "DocumentMoniker": "C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\ProyectoFinal\\Models\\Servicio.cs",
+              "RelativeDocumentMoniker": "ProyectoFinal\\Models\\Servicio.cs",
+              "ToolTip": "C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\ProyectoFinal\\Models\\Servicio.cs",
+              "RelativeToolTip": "ProyectoFinal\\Models\\Servicio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T12:33:20.373Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Paciente.cs",
+              "DocumentMoniker": "C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\ProyectoFinal\\Models\\Paciente.cs",
+              "RelativeDocumentMoniker": "ProyectoFinal\\Models\\Paciente.cs",
+              "ToolTip": "C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\ProyectoFinal\\Models\\Paciente.cs",
+              "RelativeToolTip": "ProyectoFinal\\Models\\Paciente.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T14:14:01.518Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Cita.cs",
+              "DocumentMoniker": "C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\ProyectoFinal\\Models\\Cita.cs",
+              "RelativeDocumentMoniker": "ProyectoFinal\\Models\\Cita.cs",
+              "ToolTip": "C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\ProyectoFinal\\Models\\Cita.cs",
+              "RelativeToolTip": "ProyectoFinal\\Models\\Cita.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAAAgAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T20:41:08.377Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TerapeutasController.cs",
+              "DocumentMoniker": "C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\ProyectoFinal\\Controllers\\TerapeutasController.cs",
+              "RelativeDocumentMoniker": "ProyectoFinal\\Controllers\\TerapeutasController.cs",
+              "ToolTip": "C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\ProyectoFinal\\Controllers\\TerapeutasController.cs",
+              "RelativeToolTip": "ProyectoFinal\\Controllers\\TerapeutasController.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAADkAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T20:57:21.94Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ServiciosController.cs",
+              "DocumentMoniker": "C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\ProyectoFinal\\Controllers\\ServiciosController.cs",
+              "RelativeDocumentMoniker": "ProyectoFinal\\Controllers\\ServiciosController.cs",
+              "ToolTip": "C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\ProyectoFinal\\Controllers\\ServiciosController.cs",
+              "RelativeToolTip": "ProyectoFinal\\Controllers\\ServiciosController.cs",
+              "ViewState": "AgIAAGwAAAAAAAAAAAAAAG8AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T20:56:44.511Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "PacientesController.cs",
+              "DocumentMoniker": "C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\ProyectoFinal\\Controllers\\PacientesController.cs",
+              "RelativeDocumentMoniker": "ProyectoFinal\\Controllers\\PacientesController.cs",
+              "ToolTip": "C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\ProyectoFinal\\Controllers\\PacientesController.cs",
+              "RelativeToolTip": "ProyectoFinal\\Controllers\\PacientesController.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAADcAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T01:55:15.247Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\ProyectoFinal\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "ProyectoFinal\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\ProyectoFinal\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "ProyectoFinal\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T02:23:35.349Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CitasController.cs",
+              "DocumentMoniker": "C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\ProyectoFinal\\Controllers\\CitasController.cs",
+              "RelativeDocumentMoniker": "ProyectoFinal\\Controllers\\CitasController.cs",
+              "ToolTip": "C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\ProyectoFinal\\Controllers\\CitasController.cs",
+              "RelativeToolTip": "ProyectoFinal\\Controllers\\CitasController.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAAAC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T20:55:15.346Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\ProyectoFinal\\Views\\Terapeutas\\Index.cshtml",
+              "RelativeDocumentMoniker": "ProyectoFinal\\Views\\Terapeutas\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\ProyectoFinal\\Views\\Terapeutas\\Index.cshtml",
+              "RelativeToolTip": "ProyectoFinal\\Views\\Terapeutas\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-09T02:03:25.692Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\ProyectoFinal\\Views\\Pacientes\\Index.cshtml",
+              "RelativeDocumentMoniker": "ProyectoFinal\\Views\\Pacientes\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\ProyectoFinal\\Views\\Pacientes\\Index.cshtml",
+              "RelativeToolTip": "ProyectoFinal\\Views\\Pacientes\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-09T01:56:16.498Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\ProyectoFinal\\Views\\Servicios\\Index.cshtml",
+              "RelativeDocumentMoniker": "ProyectoFinal\\Views\\Servicios\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\ProyectoFinal\\Views\\Servicios\\Index.cshtml",
+              "RelativeToolTip": "ProyectoFinal\\Views\\Servicios\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-09T01:57:53.043Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\ProyectoFinal\\Views\\Citas\\Index.cshtml",
+              "RelativeDocumentMoniker": "ProyectoFinal\\Views\\Citas\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\ProyectoFinal\\Views\\Citas\\Index.cshtml",
+              "RelativeToolTip": "ProyectoFinal\\Views\\Citas\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-24T21:04:17.895Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\ProyectoFinal\\Views\\Citas\\Edit.cshtml",
+              "RelativeDocumentMoniker": "ProyectoFinal\\Views\\Citas\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\ProyectoFinal\\Views\\Citas\\Edit.cshtml",
+              "RelativeToolTip": "ProyectoFinal\\Views\\Citas\\Edit.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAMAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-08T21:44:32.213Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\ProyectoFinal\\Views\\Servicios\\Details.cshtml",
+              "RelativeDocumentMoniker": "ProyectoFinal\\Views\\Servicios\\Details.cshtml",
+              "ToolTip": "C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\ProyectoFinal\\Views\\Servicios\\Details.cshtml",
+              "RelativeToolTip": "ProyectoFinal\\Views\\Servicios\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-08T21:56:28.206Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\ProyectoFinal\\Views\\Terapeutas\\Details.cshtml",
+              "RelativeDocumentMoniker": "ProyectoFinal\\Views\\Terapeutas\\Details.cshtml",
+              "ToolTip": "C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\ProyectoFinal\\Views\\Terapeutas\\Details.cshtml",
+              "RelativeToolTip": "ProyectoFinal\\Views\\Terapeutas\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-08T22:00:21.441Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\ProyectoFinal\\Views\\Terapeutas\\Edit.cshtml",
+              "RelativeDocumentMoniker": "ProyectoFinal\\Views\\Terapeutas\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\ProyectoFinal\\Views\\Terapeutas\\Edit.cshtml",
+              "RelativeToolTip": "ProyectoFinal\\Views\\Terapeutas\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-08T22:00:34.097Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\ProyectoFinal\\Views\\Terapeutas\\Delete.cshtml",
+              "RelativeDocumentMoniker": "ProyectoFinal\\Views\\Terapeutas\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\ProyectoFinal\\Views\\Terapeutas\\Delete.cshtml",
+              "RelativeToolTip": "ProyectoFinal\\Views\\Terapeutas\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-08T22:00:11.896Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\ProyectoFinal\\Views\\Pacientes\\Edit.cshtml",
+              "RelativeDocumentMoniker": "ProyectoFinal\\Views\\Pacientes\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\ProyectoFinal\\Views\\Pacientes\\Edit.cshtml",
+              "RelativeToolTip": "ProyectoFinal\\Views\\Pacientes\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-08T21:59:00.591Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\ProyectoFinal\\Views\\Pacientes\\Details.cshtml",
+              "RelativeDocumentMoniker": "ProyectoFinal\\Views\\Pacientes\\Details.cshtml",
+              "ToolTip": "C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\ProyectoFinal\\Views\\Pacientes\\Details.cshtml",
+              "RelativeToolTip": "ProyectoFinal\\Views\\Pacientes\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-08T21:58:40.805Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\ProyectoFinal\\Views\\Pacientes\\Delete.cshtml",
+              "RelativeDocumentMoniker": "ProyectoFinal\\Views\\Pacientes\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\ProyectoFinal\\Views\\Pacientes\\Delete.cshtml",
+              "RelativeToolTip": "ProyectoFinal\\Views\\Pacientes\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-08T21:58:17.828Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\ProyectoFinal\\Views\\Servicios\\Edit.cshtml",
+              "RelativeDocumentMoniker": "ProyectoFinal\\Views\\Servicios\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\ProyectoFinal\\Views\\Servicios\\Edit.cshtml",
+              "RelativeToolTip": "ProyectoFinal\\Views\\Servicios\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-08T21:56:46.993Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\ProyectoFinal\\Views\\Servicios\\Delete.cshtml",
+              "RelativeDocumentMoniker": "ProyectoFinal\\Views\\Servicios\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\ProyectoFinal\\Views\\Servicios\\Delete.cshtml",
+              "RelativeToolTip": "ProyectoFinal\\Views\\Servicios\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-08T21:56:06.767Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "202508082052048_AgregarDuracionMinutos.cs",
+              "DocumentMoniker": "C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\ProyectoFinal\\Migrations\\202508082052048_AgregarDuracionMinutos.cs",
+              "RelativeDocumentMoniker": "ProyectoFinal\\Migrations\\202508082052048_AgregarDuracionMinutos.cs",
+              "ToolTip": "C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\ProyectoFinal\\Migrations\\202508082052048_AgregarDuracionMinutos.cs",
+              "RelativeToolTip": "ProyectoFinal\\Migrations\\202508082052048_AgregarDuracionMinutos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T20:52:14.498Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Configuration.cs",
+              "DocumentMoniker": "C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\ProyectoFinal\\Migrations\\Configuration.cs",
+              "RelativeDocumentMoniker": "ProyectoFinal\\Migrations\\Configuration.cs",
+              "ToolTip": "C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\ProyectoFinal\\Migrations\\Configuration.cs",
+              "RelativeToolTip": "ProyectoFinal\\Migrations\\Configuration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T15:20:58.02Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\ProyectoFinal\\Web.config",
+              "RelativeDocumentMoniker": "ProyectoFinal\\Web.config",
+              "ToolTip": "C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\ProyectoFinal\\Web.config",
+              "RelativeToolTip": "ProyectoFinal\\Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADsAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-07-22T13:05:21.593Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\ProyectoFinal\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "ProyectoFinal\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\ProyectoFinal\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "ProyectoFinal\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAADMAAAAAAAAAAAAAAFUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-22T21:13:13.352Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\ProyectoFinal\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "ProyectoFinal\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\ProyectoFinal\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "ProyectoFinal\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-31T11:16:39.941Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "202507311521239_ActualizarModeloCita.cs",
+              "DocumentMoniker": "C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\ProyectoFinal\\Migrations\\202507311521239_ActualizarModeloCita.cs",
+              "RelativeDocumentMoniker": "ProyectoFinal\\Migrations\\202507311521239_ActualizarModeloCita.cs",
+              "ToolTip": "C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\ProyectoFinal\\Migrations\\202507311521239_ActualizarModeloCita.cs",
+              "RelativeToolTip": "ProyectoFinal\\Migrations\\202507311521239_ActualizarModeloCita.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T15:21:31.596Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "_LayoutInicio.cshtml",
+              "DocumentMoniker": "C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\ProyectoFinal\\Views\\Shared\\_LayoutInicio.cshtml",
+              "RelativeDocumentMoniker": "ProyectoFinal\\Views\\Shared\\_LayoutInicio.cshtml",
+              "ToolTip": "C:\\Users\\Yisel Ramirez\\Desktop\\TrabajosDelaUFHEC\\Marcos\\ProyectoFinal\\ProyectoFinal\\Views\\Shared\\_LayoutInicio.cshtml",
+              "RelativeToolTip": "ProyectoFinal\\Views\\Shared\\_LayoutInicio.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABIAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-31T11:14:57.283Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

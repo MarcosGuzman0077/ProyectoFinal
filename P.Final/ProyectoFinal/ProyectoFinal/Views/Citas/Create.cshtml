@@ -1,0 +1,93 @@
+﻿@model ProyectoFinal.Models.Cita
+
+@{
+    ViewBag.Title = "Agendar Cita";
+}
+
+<h2>Agendar Cita</h2>
+
+@using (Html.BeginForm())
+{
+    @Html.AntiForgeryToken()
+
+<div class="form-horizontal">
+    <hr />
+
+    <div class="form-group">
+        @Html.LabelFor(model => model.PacienteId, htmlAttributes: new { @class = "control-label col-md-2" })
+        <div class="col-md-10">
+            @Html.DropDownList("PacienteId", null, "Seleccione un paciente", htmlAttributes: new { @class = "form-control" })
+        </div>
+    </div>
+
+    <div class="form-group">
+        @Html.LabelFor(model => model.ServicioId, htmlAttributes: new { @class = "control-label col-md-2" })
+        <div class="col-md-10">
+            @Html.DropDownList("ServicioId", null, "Seleccione un servicio", htmlAttributes: new { @class = "form-control", @id = "ServicioId" })
+        </div>
+    </div>
+
+    <!-- Campo Duración -->
+    
+    <div class="form-group">
+        @Html.LabelFor(model => model.DuracionMinutos, htmlAttributes: new { @class = "control-label" })
+        @Html.EditorFor(model => model.DuracionMinutos, new { htmlAttributes = new { @class = "form-control" } })
+        @Html.ValidationMessageFor(model => model.DuracionMinutos, "", new { @class = "text-danger" })
+    </div>
+
+
+
+    <div class="form-group">
+        @Html.LabelFor(model => model.TerapeutaId, htmlAttributes: new { @class = "control-label col-md-2" })
+        <div class="col-md-10">
+            @Html.DropDownList("TerapeutaId", null, "Seleccione un terapeuta", htmlAttributes: new { @class = "form-control" })
+        </div>
+    </div>
+
+    <div class="form-group">
+        @Html.LabelFor(model => model.Fecha, htmlAttributes: new { @class = "control-label col-md-2" })
+        <div class="col-md-10">
+            @Html.TextBoxFor(model => model.Fecha, "{0:yyyy-MM-dd}", new { type = "date", @class = "form-control" })
+        </div>
+    </div>
+
+    <div class="form-group">
+        @Html.LabelFor(model => model.Hora, htmlAttributes: new { @class = "control-label col-md-2" })
+        <div class="col-md-10">
+            @Html.TextBoxFor(model => model.Hora, "{0:hh\\:mm}", new { type = "time", @class = "form-control" })
+        </div>
+    </div>
+
+    <div class="form-group">
+        <div class="col-md-offset-2 col-md-10">
+            <input type="submit" value="Guardar" class="btn btn-success" />
+        </div>
+    </div>
+</div>
+}
+
+<div>
+    @Html.ActionLink("Volver a la lista", "Index")
+</div>
+
+@section Scripts {
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script>
+        $(document).ready(function () {
+            $("#ServicioId").change(function () {
+                var servicioId = $(this).val();
+                if (servicioId) {
+                    $.getJSON('@Url.Action("ObtenerDuracion", "Citas")', { id: servicioId }, function (data) {
+                        if (data && data.duracion) {
+                            $("#Duracion").val(data.duracion);
+                        } else {
+                            $("#Duracion").val("");
+                        }
+                    });
+                } else {
+                    $("#Duracion").val("");
+                }
+            });
+        });
+    </script>
+}

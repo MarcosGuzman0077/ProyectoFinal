@@ -1,0 +1,38 @@
+﻿
+<p>
+    @Html.ActionLink("Crear nueva cita", "Create", "Citas", null, new { @class = "btn btn-primary" })
+</p>
+
+<p>
+    @Html.ActionLink("Exportar a CSV", "ExportarCsv", null, new { @class = "btn btn-primary" })
+</p>
+
+
+<table class="table">
+    <tr>
+        <th>Paciente</th>
+        <th>Servicio</th>
+        <th>Terapeuta</th>
+        <th>Fecha</th>
+        <th>Hora</th>
+        <th>Acciones</th>
+    </tr>
+
+    @foreach (var item in Model)
+    {
+        <tr>
+            <td>@item.Paciente.Nombre</td>
+            <td>@item.Servicio.Nombre</td>
+
+            <td>@item.Terapeuta.Nombre</td>
+            <td>@item.Fecha.ToString("yyyy-MM-dd")</td>
+            <td>@item.Hora</td>
+            <td>
+                @Html.ActionLink("Editar", "Editar", new { id = item.CitaId }) |
+                @Html.ActionLink("Detalles", "Detalles", new { id = item.CitaId }) |
+                @Html.ActionLink("Borrar", "Borrar", new { id = item.CitaId })
+            </td>
+        </tr>
+    }
+</table>
+
